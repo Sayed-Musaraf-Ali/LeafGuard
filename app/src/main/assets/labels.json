@@ -1,0 +1,349 @@
+{
+  "schema": 1,
+  "input_size": 224,
+  "confidence_threshold": 0.7,
+  "labels": [
+    {
+      "index": 0,
+      "raw": "Apple___Apple_scab",
+      "crop": "Apple",
+      "condition": "Apple scab",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 1,
+      "raw": "Apple___Black_rot",
+      "crop": "Apple",
+      "condition": "Black rot",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 2,
+      "raw": "Apple___Cedar_apple_rust",
+      "crop": "Apple",
+      "condition": "Cedar apple rust",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 3,
+      "raw": "Apple___healthy",
+      "crop": "Apple",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 4,
+      "raw": "Blueberry___healthy",
+      "crop": "Blueberry",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 5,
+      "raw": "Cherry_(including_sour)___Powdery_mildew",
+      "crop": "Cherry (including sour)",
+      "condition": "Powdery mildew",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 6,
+      "raw": "Cherry_(including_sour)___healthy",
+      "crop": "Cherry (including sour)",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 7,
+      "raw": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "crop": "Corn (maize)",
+      "condition": "Cercospora leaf spot Gray leaf spot",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 8,
+      "raw": "Corn_(maize)___Common_rust_",
+      "crop": "Corn (maize)",
+      "condition": "Common rust",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 9,
+      "raw": "Corn_(maize)___Northern_Leaf_Blight",
+      "crop": "Corn (maize)",
+      "condition": "Northern Leaf Blight",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 10,
+      "raw": "Corn_(maize)___healthy",
+      "crop": "Corn (maize)",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 11,
+      "raw": "Grape___Black_rot",
+      "crop": "Grape",
+      "condition": "Black rot",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 12,
+      "raw": "Grape___Esca_(Black_Measles)",
+      "crop": "Grape",
+      "condition": "Esca (Black Measles)",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 13,
+      "raw": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+      "crop": "Grape",
+      "condition": "Leaf blight (Isariopsis Leaf Spot)",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 14,
+      "raw": "Grape___healthy",
+      "crop": "Grape",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 15,
+      "raw": "Orange___Haunglongbing_(Citrus_greening)",
+      "crop": "Orange",
+      "condition": "Haunglongbing (Citrus greening)",
+      "healthy": false,
+      "category": "vector_or_virus",
+      "note": "This is usually spread by insects and infected plants cannot be cured. Remove and safely dispose of badly affected plants, control insect pests, and ask your local agriculture office (KVK) for guidance."
+    },
+    {
+      "index": 16,
+      "raw": "Peach___Bacterial_spot",
+      "crop": "Peach",
+      "condition": "Bacterial spot",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 17,
+      "raw": "Peach___healthy",
+      "crop": "Peach",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 18,
+      "raw": "Pepper,_bell___Bacterial_spot",
+      "crop": "Pepper, bell",
+      "condition": "Bacterial spot",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 19,
+      "raw": "Pepper,_bell___healthy",
+      "crop": "Pepper, bell",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 20,
+      "raw": "Potato___Early_blight",
+      "crop": "Potato",
+      "condition": "Early blight",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 21,
+      "raw": "Potato___Late_blight",
+      "crop": "Potato",
+      "condition": "Late blight",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 22,
+      "raw": "Potato___healthy",
+      "crop": "Potato",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 23,
+      "raw": "Raspberry___healthy",
+      "crop": "Raspberry",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 24,
+      "raw": "Soybean___healthy",
+      "crop": "Soybean",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 25,
+      "raw": "Squash___Powdery_mildew",
+      "crop": "Squash",
+      "condition": "Powdery mildew",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 26,
+      "raw": "Strawberry___Leaf_scorch",
+      "crop": "Strawberry",
+      "condition": "Leaf scorch",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 27,
+      "raw": "Strawberry___healthy",
+      "crop": "Strawberry",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    },
+    {
+      "index": 28,
+      "raw": "Tomato___Bacterial_spot",
+      "crop": "Tomato",
+      "condition": "Bacterial spot",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 29,
+      "raw": "Tomato___Early_blight",
+      "crop": "Tomato",
+      "condition": "Early blight",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 30,
+      "raw": "Tomato___Late_blight",
+      "crop": "Tomato",
+      "condition": "Late blight",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 31,
+      "raw": "Tomato___Leaf_Mold",
+      "crop": "Tomato",
+      "condition": "Leaf Mold",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 32,
+      "raw": "Tomato___Septoria_leaf_spot",
+      "crop": "Tomato",
+      "condition": "Septoria leaf spot",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 33,
+      "raw": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "crop": "Tomato",
+      "condition": "Spider mites Two-spotted spider mite",
+      "healthy": false,
+      "category": "pest",
+      "note": "Mite damage is possible. Check the underside of leaves, reduce plant stress, and ask your local agriculture office for control options before spraying."
+    },
+    {
+      "index": 34,
+      "raw": "Tomato___Target_Spot",
+      "crop": "Tomato",
+      "condition": "Target Spot",
+      "healthy": false,
+      "category": "fungal_bacterial",
+      "note": "Remove badly affected leaves, avoid wetting leaves late in the day, improve airflow, and consult your local agriculture office or KVK before using any spray."
+    },
+    {
+      "index": 35,
+      "raw": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "crop": "Tomato",
+      "condition": "Tomato Yellow Leaf Curl Virus",
+      "healthy": false,
+      "category": "vector_or_virus",
+      "note": "This is usually spread by insects and infected plants cannot be cured. Remove and safely dispose of badly affected plants, control insect pests, and ask your local agriculture office (KVK) for guidance."
+    },
+    {
+      "index": 36,
+      "raw": "Tomato___Tomato_mosaic_virus",
+      "crop": "Tomato",
+      "condition": "Tomato mosaic virus",
+      "healthy": false,
+      "category": "vector_or_virus",
+      "note": "This is usually spread by insects and infected plants cannot be cured. Remove and safely dispose of badly affected plants, control insect pests, and ask your local agriculture office (KVK) for guidance."
+    },
+    {
+      "index": 37,
+      "raw": "Tomato___healthy",
+      "crop": "Tomato",
+      "condition": "Healthy",
+      "healthy": true,
+      "category": "healthy",
+      "note": "No visible disease signs detected on this leaf. Keep monitoring and re-scan if spots, curling or discolouration appear."
+    }
+  ]
+}

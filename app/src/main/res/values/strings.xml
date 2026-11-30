@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LeafGuard</string>
+    <string name="tips">Tips: Focus on a single leaf, ensure good lighting, and avoid busy backgrounds.</string>
+    <string name="camera_denied">Camera permission is required to scan leaves.</string>
+    <string name="model_error">Error initializing the AI model.</string>
+    <string name="load_error">Failed to load the image.</string>
+    <string name="uncertain_title">Result Uncertain</string>
+    <string name="uncertain_message">The model is not confident enough. Please try again with a clearer photo or different angle. Top matches below:</string>
+    <string name="disclaimer">Disclaimer: This is an AI estimate for 14 supported crops. It is NOT a medical or clinical diagnosis and is not 100% guaranteed. For critical decisions, consult a local agriculture officer or KVK (Krishi Vigyan Kendra).</string>
+    <string name="about_title">About LeafGuard</string>
+    <string name="about_body">LeafGuard uses on-device AI to identify plant diseases. \n\nSupported Crops: Apple, Blueberry, Cherry, Corn, Grape, Orange, Peach, Bell Pepper, Potato, Raspberry, Soybean, Squash, Strawberry, Tomato. \n\nNote: Rice, Wheat, and Cotton are currently not supported.</string>
+    <string name="take_photo">Take photo</string>
+    <string name="from_gallery">From gallery</string>
+    <string name="scan_another">Scan another leaf</string>
+    <string name="about_limits">About &amp; limits</string>
+</resources>
